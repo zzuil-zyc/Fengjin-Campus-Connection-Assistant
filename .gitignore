@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+dist/
+build/
+build_deps/
+package_runtime.zip
+credentials.bin
+credential-*
+*.log
+
